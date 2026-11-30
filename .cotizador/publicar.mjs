@@ -12,12 +12,22 @@ const [qPath, cfgPath] = process.argv.slice(2);
 if (!qPath || !cfgPath) { console.error("Uso: node .cotizador/publicar.mjs cotizacion.json config.json"); process.exit(1); }
 const q = JSON.parse(fs.readFileSync(qPath, "utf8"));
 const cfg = JSON.parse(fs.readFileSync(cfgPath, "utf8"));
-const TPL = fs.readFileSync(path.join(aqui, "template.html"), "utf8");
+const TPL = fs.readFileSync(path.join(aqui, q.tipo === "fee" ? "template-fee.html" : "template.html"), "utf8");
 
 const slugify = s => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const val = s => { s = String(s ?? "").trim(); if (/^(s[ií]|✓|incluido|incluida)$/i.test(s)) return true; if (!s || /^no$/i.test(s)) return false; return s; };
 
+const primeroMesQueViene = () => { const d = new Date(); d.setDate(1); d.setMonth(d.getMonth() + 1); return d.toISOString().slice(0, 10); };
+function datosFee(q) {
+  return { servicio: q.servicio, cliente: q.cliente, numero: q.numero, fecha: q.fecha, validezDias: +q.validezDias || 15,
+    inicio: q.inicio || primeroMesQueViene(), fin: q.fin || "", meses: +q.meses || 1, contacto: cfg.contacto,
+    intro: q.intro, frentesTitulo: q.frentesTitulo, frentesBajada: q.frentesBajada, frentes: q.frentes || [], objetivos: q.objetivos || [],
+    roles: (q.rolesFee || []).map(r => ({ rol: r.rol, detalle: r.detalle, horasMes: +r.horasMes || 0, valorHora: +r.valorHora || 0 })),
+    notaPrecios: q.notaPrecios, masIva: q.masIva !== false, feeTexto: q.feeTexto, proceso: q.proceso || [], faq: q.faq || [],
+    portfolio: /^https:\/\//.test(q.portfolio || "") ? q.portfolio : "", condiciones: q.condiciones || [], cierre: q.cierre };
+}
 function datos(q) {
+  if (q.tipo === "fee") return datosFee(q);
   const e = q.estrategia || {}, c = q.consultoria || {}, pagos = (e.pagos || []).map(n => +n || 0).filter(n => n > 0);
   const filas = q.filas || [], planes = q.planes || [];
   return { servicio: q.servicio, cliente: q.cliente, fecha: q.fecha, validezDias: +q.validezDias || 15, contacto: cfg.contacto,

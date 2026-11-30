@@ -10,5 +10,5 @@ Para publicar las pendientes:
 3. Commit y push a `main`.
 4. En el artefacto, actualizar la cotización: `publicacion = { estado: "publicada", url: "https://viceversacomunicacion.github.io/propuestas/<carpeta>/", fecha }`.
 
-`template.html` es la plantilla de la propuesta con el marcador `/*__PROPUESTA__*/`. Si se cambia el diseño, hay que cambiarlo acá y en el cotizador.
+Hay dos plantillas con el marcador `/*__PROPUESTA__*/`: `template.html` para propuestas de planes (`tipo: "planes"`, como Denise Pastrello) y `template-fee.html` para fee por horas (`tipo: "fee"`, como Central Puerto). El script elige según `tipo`. Si se cambia el diseño, hay que cambiarlo acá y en el cotizador.
 Esta carpeta empieza con punto, así que GitHub Pages no la publica.
