@@ -21,87 +21,123 @@
 -->
 <script>
 const PROPUESTA = {
-  servicio: "Propuesta de comunicación integrada",
-  cliente: "Central Puerto",
-  numero: "VV-2026-CP01",
-  fecha: "2026-11-18",          // AAAA-MM-DD
-  validezDias: 15,
-  inicio: "2027-01-02",         // primer día del servicio
-  fin: "2028-01-02",            // último día (opcional: si queda vacío, se calcula con meses)
-  meses: 12,                    // cantidad de cuotas mensuales
-  contacto: {
-    agenda: "https://calendar.app.google/ij48zrzcuB1mf4f3A",
-    whatsapp: "5493571592400",
-    email: "hola@viceversacomunicacion.com"
+  "servicio": "Propuesta de comunicación integrada",
+  "cliente": "Central Puerto",
+  "numero": "VV-2026-CP01",
+  "fecha": "2026-11-18",
+  "validezDias": 40,
+  "inicio": "2027-01-02",
+  "fin": "2028-01-02",
+  "meses": 12,
+  "contacto": {
+    "agenda": "https://calendar.app.google/ij48zrzcuB1mf4f3A",
+    "email": "hola@viceversacomunicacion.com",
+    "whatsapp": "5493571592400"
   },
-
-  intro: "Una empresa de energía se conoce por lo que genera, pero también por las personas que lo hacen posible. Esta propuesta reúne la comunicación de marca, la comunicación interna y la marca empleadora de Central Puerto en un solo equipo y una sola estrategia, con una bolsa de horas mensual que se asigna según las prioridades de cada momento.",
-
-  // Los tres frentes de la comunicación integrada
-  frentes: [
-    { titulo: "Marca", texto: "Una identidad coherente en todos los canales: redes institucionales, presentaciones, piezas y mensajes clave alineados con el posicionamiento de la compañía." },
-    { titulo: "Comunicación interna", texto: "Equipos informados y conectados en todas las sedes, con campañas, piezas estáticas y animadas y canales internos que se usan y se leen." },
-    { titulo: "Marca empleadora", texto: "Contar hacia afuera cómo es trabajar en Central Puerto, para atraer talento técnico y profesional y reforzar el orgullo de pertenencia." }
+  "intro": "Una empresa de energía se conoce por lo que genera, pero también por las personas que lo hacen posible. Esta propuesta reúne la comunicación de marca, la comunicación interna y la marca empleadora de Central Puerto en un solo equipo y una sola estrategia, con una bolsa de horas mensual que se asigna según las prioridades de cada momento.",
+  "frentesTitulo": "Tres frentes, una sola estrategia",
+  "frentesBajada": "El mismo equipo trabaja los tres frentes, así lo que se dice afuera y lo que se vive adentro va en la misma dirección.",
+  "frentes": [
+    {
+      "titulo": "Marca",
+      "texto": "Una identidad coherente en todos los canales: redes institucionales, presentaciones, piezas y mensajes clave alineados con el posicionamiento de la compañía."
+    },
+    {
+      "titulo": "Comunicación interna",
+      "texto": "Equipos informados y conectados en todas las sedes, con campañas, piezas estáticas y animadas y canales internos que se usan y se leen."
+    },
+    {
+      "titulo": "Marca empleadora",
+      "texto": "Contar hacia afuera cómo es trabajar en Central Puerto, para atraer talento técnico y profesional y reforzar el orgullo de pertenencia."
+    }
   ],
-
-  objetivos: [
+  "objetivos": [
     "Que marca, comunicación interna y marca empleadora cuenten la misma historia, con un mismo tono y un mismo sistema visual.",
     "Sostener un flujo constante de piezas para todos los públicos, sin que cada área tenga que salir a buscar proveedor.",
     "Gestionar todas las cuentas que se definan con un solo equipo y un conteo de horas transparente.",
     "Medir lo que se hace y ajustar las prioridades de cada mes con datos."
   ],
-
-  // Equipo y horas. horasMes x meses = horas totales; x valorHora = importe
-  roles: [
+  "roles": [
     {
-      rol: "Dirección de cuenta",
-      detalle: "Se contemplan 5 horas mensuales de dirección para definir la estrategia de comunicación integrada, coordinar al equipo, presentar propuestas a referentes internos y hacer el seguimiento general de la cuenta.",
-      horasMes: 5, valorHora: 55000
+      "rol": "Dirección de cuenta",
+      "detalle": "Se contemplan 5 horas mensuales de dirección para definir la estrategia de comunicación integrada, coordinar al equipo, presentar propuestas a referentes internos y hacer el seguimiento general de la cuenta.",
+      "horasMes": 5,
+      "valorHora": 55000
     },
     {
-      rol: "Consultoría en comunicación",
-      detalle: "Se contemplan 25 horas mensuales de consultoría para propuestas de acciones de marca, comunicación interna y marca empleadora, planificación de campañas, redacción y corrección de piezas.",
-      horasMes: 25, valorHora: 35000
+      "rol": "Consultoría en comunicación",
+      "detalle": "Se contemplan 25 horas mensuales de consultoría para propuestas de acciones de marca, comunicación interna y marca empleadora, planificación de campañas, redacción y corrección de piezas.",
+      "horasMes": 25,
+      "valorHora": 35000
     },
     {
-      rol: "Diseño gráfico (dos diseñadores)",
-      detalle: "Se contemplan 80 horas mensuales de diseño, 40 por diseñador, para piezas de marca, de comunicación interna y de marca empleadora, estáticas y animadas (GIFs), y su adaptación a cada canal.",
-      horasMes: 80, valorHora: 35000
+      "rol": "Diseño gráfico (dos diseñadores)",
+      "detalle": "Se contemplan 80 horas mensuales de diseño, 40 por diseñador, para piezas de marca, de comunicación interna y de marca empleadora, estáticas y animadas (GIFs), y su adaptación a cada canal.",
+      "horasMes": 80,
+      "valorHora": 35000
     },
     {
-      rol: "Community management",
-      detalle: "Se contemplan 25 horas mensuales para gestionar todas las cuentas que se definan: calendario, publicación, moderación y reporte. Las horas se distribuyen entre las cuentas y se informan con un conteo mensual.",
-      horasMes: 25, valorHora: 35000
+      "rol": "Community management",
+      "detalle": "Se contemplan 25 horas mensuales para gestionar todas las cuentas que se definan: calendario, publicación, moderación y reporte. Las horas se distribuyen entre las cuentas y se informan con un conteo mensual.",
+      "horasMes": 25,
+      "valorHora": 35000
     }
   ],
-  notaPrecios: "Valores en pesos argentinos, más IVA.",
-
-  // Pasos en orden: se muestran numerados
-  proceso: [
-    { titulo: "Arranque", texto: "Reunión inicial con los referentes de cada área para conocer prioridades, públicos y canales, y definir qué cuentas gestionamos." },
-    { titulo: "Estrategia integrada", texto: "Mensajes clave, tono y sistema visual compartido por los tres frentes, con un plan de acciones para el período." },
-    { titulo: "Producción mensual", texto: "Planificamos el mes, diseñamos, redactamos y publicamos. Cada pieza pasa por la validación de Central Puerto." },
-    { titulo: "Conteo y ajuste", texto: "Cada mes informamos las horas usadas por rol y por frente, los resultados y las prioridades del mes siguiente." }
+  "notaPrecios": "Valores en pesos argentinos, más IVA.",
+  "masIva": true,
+  "feeTexto": "facturadas por mes adelantado y con ajuste trimestral por IPC INDEC.",
+  "proceso": [
+    {
+      "titulo": "Arranque",
+      "texto": "Reunión inicial con los referentes de cada área para conocer prioridades, públicos y canales, y definir qué cuentas gestionamos."
+    },
+    {
+      "titulo": "Estrategia integrada",
+      "texto": "Mensajes clave, tono y sistema visual compartido por los tres frentes, con un plan de acciones para el período."
+    },
+    {
+      "titulo": "Producción mensual",
+      "texto": "Planificamos el mes, diseñamos, redactamos y publicamos. Cada pieza pasa por la validación de Central Puerto."
+    },
+    {
+      "titulo": "Conteo y ajuste",
+      "texto": "Cada mes informamos las horas usadas por rol y por frente, los resultados y las prioridades del mes siguiente."
+    }
   ],
-
-  // Preguntas frecuentes (se muestran como desplegables)
-  faq: [
-    { p: "¿Hay un límite de cuentas o redes para gestionar?", r: "No. La cantidad de cuentas no cambia el fee. Trabajamos con una bolsa de horas mensual y gestionamos todas las cuentas que se definan, según las prioridades de cada momento." },
-    { p: "¿Cómo se reparten las horas?", r: "Al inicio de cada mes acordamos las prioridades con los referentes de cada área y asignamos las horas en función de eso. A fin de mes informamos un conteo de horas por rol y por frente." },
-    { p: "¿Qué pasa si necesitamos más velocidad o más volumen?", r: "Se pueden sumar horas a la bolsa mensual o incorporar un perfil más al equipo. Lo evaluamos juntos según la necesidad y lo cotizamos aparte antes de avanzar." },
-    { p: "¿Pueden cambiar las prioridades en el medio del mes?", r: "Sí. Si surge algo urgente, reordenamos la planificación del mes con ustedes y movemos las horas hacia lo que más importa en ese momento." },
-    { p: "¿Cuándo empezamos a trabajar?", r: "El servicio arranca el 2 de enero de 2027. Antes coordinamos la reunión de arranque con los referentes de cada área para llegar con la estrategia encaminada." },
-    { p: "¿Qué no está incluido?", r: "Todo lo que exceda los recursos y perfiles cotizados en esta propuesta. Por ejemplo, la pauta paga, la producción audiovisual (filmaciones), la impresión de piezas, los eventos y las activaciones. Si los necesitan, los cotizamos como servicios aparte." }
+  "faq": [
+    {
+      "p": "¿Hay un límite de cuentas o redes para gestionar?",
+      "r": "No. La cantidad de cuentas no cambia el fee. Trabajamos con una bolsa de horas mensual y gestionamos todas las cuentas que se definan, según las prioridades de cada momento."
+    },
+    {
+      "p": "¿Cómo se reparten las horas?",
+      "r": "Al inicio de cada mes acordamos las prioridades con los referentes de cada área y asignamos las horas en función de eso. A fin de mes informamos un conteo de horas por rol y por frente."
+    },
+    {
+      "p": "¿Qué pasa si necesitamos más velocidad o más volumen?",
+      "r": "Se pueden sumar horas a la bolsa mensual o incorporar un perfil más al equipo. Lo evaluamos juntos según la necesidad y lo cotizamos aparte antes de avanzar."
+    },
+    {
+      "p": "¿Pueden cambiar las prioridades en el medio del mes?",
+      "r": "Sí. Si surge algo urgente, reordenamos la planificación del mes con ustedes y movemos las horas hacia lo que más importa en ese momento."
+    },
+    {
+      "p": "¿Cuándo empezamos a trabajar?",
+      "r": "El servicio arranca el 2 de enero de 2027. Antes coordinamos la reunión de arranque con los referentes de cada área para llegar con la estrategia encaminada."
+    },
+    {
+      "p": "¿Qué no está incluido?",
+      "r": "Todo lo que exceda los recursos y perfiles cotizados en esta propuesta. Por ejemplo, la pauta paga, la producción audiovisual (filmaciones), la impresión de piezas, los eventos y las activaciones. Si los necesitan, los cotizamos como servicios aparte."
+    }
   ],
-
-  portfolio: "https://viceversacomunicacion.github.io/viceversa-portfolio/",
-
-  condiciones: [
+  "portfolio": "https://viceversacomunicacion.github.io/viceversa-portfolio/",
+  "condiciones": [
     "Fee mensual facturado por mes adelantado.",
     "Ajuste trimestral de los valores según IPC INDEC.",
     "Cada pieza pasa por la aprobación de Central Puerto antes de publicarse o difundirse.",
     "Para dar de baja el servicio se pide un mes de preaviso."
-  ]
+  ],
+  "cierre": "Coordinamos la reunión de arranque con los referentes de cada área."
 };
 </script>
 
@@ -337,8 +373,8 @@ section[id]{scroll-margin-top:3.6rem}
 
   <section class="frentes">
     <div class="wrap">
-      <h2>Tres frentes, una sola estrategia</h2>
-      <p class="frentes-bajada">El mismo equipo trabaja los tres frentes, así lo que se dice afuera y lo que se vive adentro va en la misma dirección.</p>
+      <h2 id="frentes-titulo"></h2>
+      <p class="frentes-bajada" id="frentes-bajada"></p>
       <div class="frentes-grid" id="frentes"></div>
     </div>
   </section>
@@ -396,7 +432,7 @@ section[id]{scroll-margin-top:3.6rem}
     <div class="wrap">
       <div>
         <h2>¿Avanzamos?</h2>
-        <p>Coordinamos la reunión de arranque con los referentes de cada área.</p>
+        <p id="cierre-txt"></p>
       </div>
       <a class="btn" id="cta-agenda" target="_blank" rel="noopener" hidden>Agendá una reunión con el equipo</a>
     </div>
@@ -443,6 +479,14 @@ section[id]{scroll-margin-top:3.6rem}
   $("faq-lista").innerHTML = (P.faq || []).map(q => "<details><summary>" + esc(q.p) + "</summary><p>" + esc(q.r) + "</p></details>").join("");
   $("condiciones").innerHTML = P.condiciones.map(c => "<li>" + esc(c) + "</li>").join("");
   $("nota").textContent = P.notaPrecios || "";
+  const IVA = P.masIva === false ? "" : " + IVA";
+  $("frentes-titulo").textContent = P.frentesTitulo || "";
+  $("frentes-bajada").textContent = P.frentesBajada || "";
+  if (!P.frentes || !P.frentes.length) $("frentes").closest("section").hidden = true;
+  $("cierre-txt").textContent = P.cierre || "Coordinamos la reunión de arranque.";
+  const ocultar = (id, lista) => { if (!lista || !lista.length) { $(id).hidden = true; const l = document.querySelector('.menu a[href="#' + id + '"]'); if (l) l.closest("li").hidden = true; } };
+  ocultar("sec-objetivos", P.objetivos); ocultar("faq", P.faq); ocultar("sec-proceso", P.proceso);
+  if (!P.condiciones || !P.condiciones.length) document.querySelector("section.condiciones").hidden = true;
 
   // Roles: tarjetas con horas y alcance (sin precios)
   let mesImp = 0;
@@ -454,13 +498,14 @@ section[id]{scroll-margin-top:3.6rem}
   $("resumen").innerHTML = '<thead><tr><th scope="col">Rol</th><th scope="col">Valor hora</th><th scope="col">Por mes</th></tr></thead><tbody>'
     + P.roles.map(r => '<tr><td>' + esc(r.rol.replace(/\s*\(.*\)$/, "")) + ' <small>(' + r.horasMes + ' h)</small></td><td>' + pesos(r.valorHora) + '</td><td>'
       + pesos(r.horasMes * r.valorHora) + '</td></tr>').join("")
-    + '</tbody><tfoot><tr><td>Total mensual</td><td></td><td>' + pesos(mesImp) + ' + IVA</td></tr></tfoot>';
+    + '</tbody><tfoot><tr><td>Total mensual</td><td></td><td>' + pesos(mesImp) + IVA + '</td></tr></tfoot>';
 
-  $("horas-intro").textContent = "Trabajamos con una bolsa de " + hMes + " horas mensuales repartidas en cuatro perfiles. "
+  const NUM = ["un", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho"];
+  $("horas-intro").textContent = "Trabajamos con una bolsa de " + hMes.toLocaleString("es-AR") + " horas mensuales repartidas en " + (NUM[P.roles.length - 1] || P.roles.length) + (P.roles.length === 1 ? " perfil. " : " perfiles. ")
     + "Así se distribuye el trabajo de cada perfil.";
-  $("fee-monto").innerHTML = pesos(mesImp) + '<span class="iva">+ IVA</span><small>fee mensual</small>';
+  $("fee-monto").innerHTML = pesos(mesImp) + (IVA ? '<span class="iva">+ IVA</span>' : '') + '<small>fee mensual</small>';
   $("fee-txt").innerHTML = "<strong>" + P.meses + " cuotas mensuales</strong> del " + esc(fechaTxt(ini)) + " al " + esc(fechaTxt(fin))
-    + ", facturadas por mes adelantado y con ajuste trimestral por IPC INDEC.";
+    + ", " + esc(P.feeTexto || "facturadas por mes adelantado y con ajuste trimestral por IPC INDEC.");
 
   // Contacto
   const C = P.contacto || {};
